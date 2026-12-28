@@ -29,6 +29,8 @@ Xây dựng ứng dụng nhật ký hành trình GPS sử dụng `expo-location`
 | `permission-denied.png` | Xử lý trường hợp từ chối quyền vị trí |
 | `history-copied.png` | Lịch sử hành trình đã lưu & trạng thái sao chép Clipboard |
 
+
+
 ![Đang theo dõi hành trình](images/tracking-active.png)
 
 
