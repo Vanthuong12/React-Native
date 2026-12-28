@@ -31,9 +31,16 @@ Xây dựng ứng dụng quản lý ghi chú offline kết hợp `AsyncStorage`,
 | `delete-confirm.png` | Hộp thoại xác nhận trước khi xóa ghi chú |
 
 ![Thêm và lọc ghi chú](images/create-filter.png)
+
+
 ![Khôi phục bản nháp](images/draft-restore.png)
+
+
 ![Clipboard và vuốt thẻ](images/clipboard-swipe.png)
+
+
 ![Xác nhận xóa](images/delete-confirm.png)
+
 
 ## 5. Kết luận
 
