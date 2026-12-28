@@ -30,8 +30,13 @@ Xây dựng ứng dụng nhật ký hành trình GPS sử dụng `expo-location`
 | `history-copied.png` | Lịch sử hành trình đã lưu & trạng thái sao chép Clipboard |
 
 ![Đang theo dõi hành trình](images/tracking-active.png)
+
+
 ![Từ chối quyền vị trí](images/permission-denied.png)
+
+
 ![Lịch sử và sao chép](images/history-copied.png)
+
 
 ## 5. Kết luận
 
