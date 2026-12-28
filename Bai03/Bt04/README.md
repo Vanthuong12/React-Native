@@ -36,7 +36,7 @@ ProfileApp cung cấp biểu mẫu nhập **Mã sinh viên**, **Họ tên**, **L
 
 ## 6. Link ứng dụng Expo
 
-[ProfileApp trên Expo Snack](https://snack.expo.dev/@vanthuong/ProfileApp)
+[ProfileApp trên Expo Snack](https://snack.expo.dev/@vanthuong/-profileapp)
 
 ## 7. Hình ảnh minh chứng
 
